@@ -1,0 +1,1 @@
+# Lab6_NumPy-Pandas_TUPM-25-0297_YAHUT
